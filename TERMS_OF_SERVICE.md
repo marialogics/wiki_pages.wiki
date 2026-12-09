@@ -4,15 +4,17 @@
 
 These Terms of Service (the “Terms”) govern your use of the Remote Jobs Africa Android application (the “App”). The App is operated by its developer (“we”, “us”, “our”). By downloading, signing in to, or using the App, you agree to these Terms. If you do not agree, do not use the App.
 
-Please also read our [Privacy Policy](PRIVACY_POLICY.md), which explains how we handle your information.
+Please also read our [Privacy Policy](https://github.com/marialogics/wiki_pages/wiki/PRIVACY_POLICY), which explains how we handle your information.
 
 ## Scope and availability of these Terms
 
 **Which app these Terms cover.** These Terms apply specifically to the **Remote Jobs Africa** app, published on Google Play as Remote Jobs Africa. They do not cover any other app, website or service, including the websites of Job Providers that the App links to.
 
-**Where to read these Terms.** These Terms are publicly accessible worldwide. There are no geographical restrictions or geofencing, and you do not need to log in or create an account to read them.
+**Where to read these Terms.** These Terms are published at [https://github.com/marialogics/wiki_pages/wiki/TERMS_OF_SERVICE](https://github.com/marialogics/wiki_pages/wiki/TERMS_OF_SERVICE) and are publicly accessible worldwide. There are no geographical restrictions or geofencing, and you do not need to log in or create an account to read them.
 
 **Finding these Terms in the App.** These Terms and our Privacy Policy are also available in the App. You can open both at the bottom of the sign-in page, under the **Continue with Email** option, before you sign in or create an account.
+
+**Agreeing by signing in.** By signing in to the App or creating an account, you acknowledge that you have read and agree to these Terms and our Privacy Policy. The sign-in page states this beside the links to both documents.
 
 ## 1. What the App does
 
