@@ -11,7 +11,7 @@ Remote Africa Jobs profile records associated with it.
 ### Follow the steps outlined below:
 
     1. Open Remote Africa Jobs and sign in.
-    2. Open **Settings**, then choose **Delete Account**.
+    2. Open Settings, then choose Delete Account.
     3. Confirm your password to verify the request and complete deletion.
 
 If you cannot sign in or use the in-app option, request deletion by email instead.
@@ -24,7 +24,7 @@ We may ask for reasonable information to verify that you own the account before 
 After verifying the request, we will delete the Firebase account and associated app profile data that we control. 
 Information may be retained where required by law or other applicable obligations. If any information must be retained, we will explain the applicable reason.
 
-[Email an account deletion request](mailto:graylogiccoders@gmail.com?subject=Account%20deletion%20request)
+[Email an account deletion request](mailto:marialogicservices@gmail.com?subject=Account%20deletion%20request)
 
 ## Data covered by the request
 
