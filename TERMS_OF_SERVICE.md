@@ -1,116 +1,60 @@
-# Remote Jobs Africa — Terms of Service
+# Remote Jobs Africa — Privacy Policy
 
-**Effective date: December 9, 2026**
+**Effective date: October 7, 2026**
 
-These Terms of Service (the “Terms”) govern your use of the Remote Jobs Africa Android application (the “App”). The App is operated by its developer (“we”, “us”, “our”). By downloading, signing in to, or using the App, you agree to these Terms. If you do not agree, do not use the App.
 
-Please also read our [Privacy Policy](https://github.com/marialogics/wiki_pages/wiki/PRIVACY_POLICY), which explains how we handle your information.
+This Privacy Policy explains how the Remote Jobs Africa Android application (the “App”) handles information when you browse job listings, continue as a guest, or create and use an account. It describes the App’s current listing and sign-in experience. Some profile, resume, saved-job, and application features represented in the code may not be available in the current user interface; this policy does not mean those features are presently active.
 
-## Scope and availability of these Terms
+This policy is published at [https://github.com/marialogics/wiki_pages/wiki/PRIVACY_POLICY](https://github.com/marialogics/wiki_pages/wiki/PRIVACY_POLICY). Please also read our [Terms of Service](https://github.com/marialogics/wiki_pages/wiki/TERMS_OF_SERVICE).
 
-**Which app these Terms cover.** These Terms apply specifically to the **Remote Jobs Africa** app, published on Google Play as Remote Jobs Africa. They do not cover any other app, website or service, including the websites of Job Providers that the App links to.
+By signing in to the App or creating an account, you acknowledge that you have read and agree to this Privacy Policy and our Terms of Service.
 
-**Where to read these Terms.** These Terms are published at [https://github.com/marialogics/wiki_pages/wiki/TERMS_OF_SERVICE](https://github.com/marialogics/wiki_pages/wiki/TERMS_OF_SERVICE) and are publicly accessible worldwide. There are no geographical restrictions or geofencing, and you do not need to log in or create an account to read them.
+## 1. Information the App handles
 
-**Finding these Terms in the App.** These Terms and our Privacy Policy are also available in the App. You can open both at the bottom of the sign-in page, under the **Continue with Email** option, before you sign in or create an account.
+### 1.1 Browse as Guest or signed in account
 
-**Agreeing by signing in.** By signing in to the App or creating an account, you acknowledge that you have read and agree to these Terms and our Privacy Policy. The sign-in page states this beside the links to both documents.
+You can browse job listings without creating an account. The App requests current listings from external job-listing providers. Those providers and their hosting services may receive ordinary connection information, such as your IP address, device or network request metadata, and the requested listing feed, and may process it under their own privacy policies. Tapping a listing opens an external website or application page, where that provider’s terms and privacy policy apply.
 
-## 1. What the App does
+The App uses Firebase to manage accounts. Registration sends your email and password to Firebase Authentication and stores your Firebase user ID, email, display name, and photo URL (if available) in Firestore. The App does not store your password in Firestore. Google may also process related device, diagnostic, and service-use information under its applicable terms and privacy documentation.
 
-The App brings together remote job listings published by independent companies and job boards (“Job Providers”) so you can browse them in one place. When you tap a listing, the App opens the Job Provider’s own website or page, where you apply directly with that provider.
+### 1.2 Analytics and diagnostics
 
-We are not an employer, recruiter or employment agency. We do not take part in hiring decisions, and we do not process job applications on anyone’s behalf.
+The App includes Firebase Analytics. Depending on the Firebase project configuration and your device settings, Google may collect app events, app/device information, and diagnostic or usage information. The App does not request access to your contacts or precise device location in its Android manifest.
 
-## 2. Eligibility
+### 1.3 Local storage and network requests
 
-You must be at least 18 years old, or the age of majority where you live if that is higher, to create an account and use the App. By using the App, you confirm that you meet this requirement and that you can enter into these Terms.
+The App uses local preferences for certain settings and uses Android encrypted preferences/Android Keystore facilities for security-token storage where the token manager is used. The job feed providers receive requests needed to retrieve current listings. The App does not intentionally include your sign-in password in job-feed requests.
 
-## 3. Your account
+## 2. Use of information
 
-**3.1 Signing in.** You can sign in with a Google account or with an email address and password.
+Information is used to:
 
-**3.2 Real email addresses only.** If you sign up with an email address, it must be a real address that you own and use. We send a verification link to the address, and you cannot sign in until you have opened it. Temporary or disposable email addresses are not accepted. We may refuse, suspend or remove accounts created with false, temporary or another person’s email address.
+  a) Provide guest job browsing and retrieve current job listings;
+  b) Create and authenticate accounts and store the basic account profile described above;
+  c) Maintain and secure the App, diagnose errors, and understand app usage where analytics is enabled; 
+  d) Comply with legal obligations and protect the rights, safety, and security of users and the service.
 
-**3.3 Keeping your account secure.** You are responsible for keeping your password and your device secure, and for all activity under your account. Tell us promptly at the contact address below if you believe your account has been used without your permission.
+## 3. Sharing and third-party services
 
-**3.4 Deleting your account.** You can delete your account at any time in **Settings → Delete Account**, or by contacting us. Deleting your account removes your account and the profile information described in the Privacy Policy, subject to any retention the law requires.
+The App uses third-party services to operate, including Google Firebase (Authentication, Firestore, and Analytics) and the job-listing providers linked in the App. When you follow a job link, you leave the App and interact directly with that provider. These organizations may process information under their own policies and may operate in countries different from yours. The App developer does not control their privacy practices or external websites.
 
-## 4. Job listings and third-party websites
+The App developer does not sell personal information. Information may also be disclosed where required by law or where reasonably necessary to protect users, the App, or the public.
 
-**4.1 Listings come from third parties.** Job listings are created and maintained by Job Providers, not by us. We do not write, verify or endorse them. We cannot guarantee that any listing is accurate, complete, current, legitimate or still open.
+## 4. Retention and account requests
 
-**4.2 Check before you apply.** Before you share personal information, documents or money with anyone, confirm the role and the organisation directly with the hiring company. A genuine employer should never ask you to pay to apply or to be hired. If a listing looks suspicious, do not respond to it, and please let us know.
+Firebase account and Firestore information is retained according to the Firebase project’s configuration and the developer’s operational and legal requirements. Local settings remain on your device until removed by you or the App. Signing out ends the current authenticated session but does not, by itself, delete the Firebase account or associated records.
 
-**4.3 Third-party terms apply.** When you leave the App to view or apply for a job, the Job Provider’s own terms and privacy policy apply. We are not responsible for third-party websites, their content, their practices, or anything that happens between you and a Job Provider or employer.
+To request access to, correction of, or deletion of account information, email the App operator at [marialogicservices@gmail.com](mailto:marialogicservices@gmail.com). Account deletion may require verification and may be subject to lawful retention requirements. Step-by-step instructions for deleting your account are at [https://github.com/marialogics/wiki_pages/wiki/Account-deletion](https://github.com/marialogics/wiki_pages/wiki/Account-deletion).
 
-**4.4 No guarantee of employment.** Using the App does not guarantee a job, an interview, a reply or any other outcome.
+## 5. Security
 
-## 5. Price
+The App and its service providers use technical and organizational measures intended to protect information. No app, network transmission, or storage system can be guaranteed to be completely secure. You are responsible for protecting access to your device and account credentials.
 
-The App is currently free to use. If we introduce paid features in the future, we will make the price and terms clear before you are charged, and any payment will be handled through Google Play under its terms.
+## 6. Changes to this policy
 
-## 6. Notifications and emails
+This policy may be updated when the App’s features, service providers, or legal requirements change. The updated version will show a revised effective date. Continued use after an update takes effect means the updated policy applies to subsequent use, subject to rights you may have under local law.
 
-**6.1 Job alerts.** With your permission, the App may send notifications about job listings. You can turn them off at any time in **Settings → Notifications** or in your device’s system settings.
 
-**6.2 Welcome email.** When you first sign in, we send one welcome email to your account address. It includes our free guide, *Remote Jobs Africa: Your Guide to Landing your next Remote Job* (PDF).
+NOTE: **The App and its job listings are provided on an “AS IS” and “AS AVAILABLE” basis, to the extent permitted by law, without warranties or guarantees of any kind.** This includes no guarantee that the App will always be available, error-free, secure, or compatible with every device, and no guarantee that job listings are complete, current, accurate, legitimate, or still open. Listings and application processes are supplied by independent third parties. You should verify a role and its requirements directly with the hiring organization before sharing information or applying. The App does not guarantee employment, an interview, or any outcome from an application.
 
-**6.3 Account emails.** We may also send emails needed to run your account, such as verification and password-reset messages.
-
-## 7. Acceptable use
-
-When using the App, you agree not to:
-
-- Create accounts using false, temporary or another person’s details, or create accounts automatically;
-- Use the App for anything unlawful, fraudulent or harmful, including posting or promoting fake job offers;
-- Copy, scrape, harvest or redistribute the App’s listings or data in bulk, or use automated tools to access the App;
-- Interfere with, disrupt, overload or try to gain unauthorised access to the App, its servers or its services;
-- Reverse engineer, decompile or modify the App, except where the law expressly allows this; or
-- Use the App in a way that infringes anyone else’s rights.
-
-## 8. Intellectual property
-
-The App, including its design, code, name, logo and our own content such as the guide, belongs to us or our licensors and is protected by law. We give you a personal, non-exclusive, non-transferable and revocable licence to use the App on your own devices for personal, non-commercial purposes, in line with these Terms.
-
-Job listings, company names and logos belong to their respective owners. Their appearance in the App does not mean those owners endorse or partner with us.
-
-## 9. Suspension and termination
-
-You can stop using the App and delete your account at any time.
-
-We may suspend or close your account, or restrict your access to the App, if you break these Terms, if we are required to by law, or if it is needed to protect other users, Job Providers or the App. Where reasonable, we will tell you why.
-
-We may also change, pause or stop offering all or part of the App at any time.
-
-## 10. Disclaimers
-
-The App and its job listings are provided **“as is” and “as available”**, to the fullest extent the law allows, without warranties of any kind. In particular, we do not promise that the App will always be available, error-free or secure, or that it will work on every device. We also do not promise that any listing is accurate, current or genuine.
-
-## 11. Limitation of liability
-
-To the fullest extent the law allows, we are not liable for any indirect, incidental, special or consequential loss. This includes lost income, lost opportunities and lost data. We are also not liable for any loss arising from:
-
-- Your use of, or inability to use, the App;
-- Any job listing or Job Provider; or
-- Any dealings you have with an employer or other third party.
-
-Because the App is provided free of charge, our total liability to you for any claim relating to the App is limited to the amount you have paid us to use it, if any.
-
-Nothing in these Terms limits or excludes any liability, consumer right or other protection that cannot legally be limited or excluded where you live.
-
-## 12. Changes to these Terms
-
-We may update these Terms when the App, our services or the law change. The updated version will show a new effective date. If the changes are significant, we will tell you in the App or by email before they take effect. If you keep using the App after the changes take effect, the updated Terms apply.
-
-## 13. Governing law
-
-These Terms are governed by the laws of Kenya. Any dispute will be handled by the courts of Kenya, unless the law of the country where you live gives you the right to bring a claim in your local courts.
-
-## 14. Google Play
-
-You download the App through Google Play, so Google’s own terms also apply to that download. Google is not responsible for the App or its content.
-
-## 15. Contact
-
-For questions about these Terms, to report a suspicious listing, or for help with your account, contact us at [marialogicservices@gmail.com](mailto:marialogicservices@gmail.com).
+Nothing in this section limits consumer rights or other protections that cannot legally be waived in your jurisdiction.
